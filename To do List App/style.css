@@ -1,0 +1,118 @@
+#logo{
+    position: absolute;
+    height:200px;
+    width: 200px;
+    top:15%;
+    left:45%
+}
+#left{
+    position: absolute;
+    height:500px;
+    left:10%;
+    top:5%;
+}
+#right{
+    position: absolute;
+    height:500px;
+    right:10%;
+    top:5%;
+}
+#heading{
+    position: absolute;
+    top:40%;
+    left:40%;
+    font-size: 50px;
+    font-family: cursive;
+ 
+}
+#qoute{
+position: absolute;
+top:60%;
+left:40%;
+font-size: 20px;
+font-family: cursive;
+}
+#started{
+    position: absolute;
+    top:72%;
+    left:45%;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    font-family: cursive;
+    background-color: #0078d4;
+    border:none;
+    color:white;
+}
+#started:hover{
+    background-color: #0067b8;
+}
+#addTask{
+    height: 50px;
+    width: 150px;
+    font-size: 20px;
+    font-family: cursive;
+    background-color: #0078d4;
+    border:none;
+    color:white;
+   position:absolute;
+   top:40%;
+   left: 60%;
+
+}
+input{
+    height:50px;
+    width:500px;
+    position:absolute;
+     top:40%;
+     left:19%;
+}
+#mainHeading{
+    position: absolute;
+    top:10%;
+    left:40%;
+    font-size: 50px;
+    font-family: cursive;
+}
+.list{
+    position: absolute;
+    top:50%;
+    left:20%;
+
+
+}
+.list li{
+
+    font-size: 20px;
+    font-family: cursive;
+    gap:10px;
+    margin-bottom: 20px;
+    
+}
+.list li button{
+    height: 30px;
+    width: 100px;
+    font-size: 15px;
+    font-family: cursive;
+    background-color: #0078d4;
+    margin-left: 20px;
+    border:none;
+    color:white;
+}
+#tk{
+    position: absolute;
+    top:20%;
+    left:70%;
+    font-size: 20px;
+    font-family: cursive;
+}   
+#ck{
+    position: absolute;
+    top:25%;
+    left:70%;
+    font-size: 20px;
+    font-family: cursive;
+}   
+.urgent{
+    color:red;
+}
